@@ -29,4 +29,5 @@ repo sync -c --no-clone-bundle --no-tags -j$(nproc)
 - [`docs/PHASE1_REPORT.md`](docs/PHASE1_REPORT.md) — Phase 1 analysis and hardware mapping
 - [`docs/PHASE2_REPORT.md`](docs/PHASE2_REPORT.md) — Phase 2 board support and first build verification
 - [`docs/PHASE3_PREP_REPORT.md`](docs/PHASE3_PREP_REPORT.md) — Phase 3 pstore/ramoops audit and non-destructive TWRP repack
+- [`docs/PORTING_PLAN.md`](docs/PORTING_PLAN.md) — Full Mi-Thorium to X00ID porting & optimization roadmap
 - [`tools/repack-x00i-boot.sh`](tools/repack-x00i-boot.sh) — Non-destructive boot/TWRP image repack script using `magiskboot`
