@@ -11,6 +11,7 @@ Port of the Mi-Thorium **Linux 4.19.325** (`msm-4.19`) kernel tree to the **ASUS
 | Board Techpack (Goodix FP + GT9xx TS) | [swiftxzs/kernel_techpack_xiaomi-msm8937](https://github.com/swiftxzs/kernel_techpack_xiaomi-msm8937) | `techpack/mi8937/4.19/master` |
 | Audio Legacy Techpack | [swiftxzs/kernel_techpack_audio-legacy](https://github.com/swiftxzs/kernel_techpack_audio-legacy) | `audio/4.19/mithorium/master` |
 | Camera Legacy Techpack | [swiftxzs/kernel_techpack_camera-legacy](https://github.com/swiftxzs/kernel_techpack_camera-legacy) | `camera/LA.UM.8.6.r1-05300-89xx.0/4.19/mithorium` |
+| Device Tree (`device/asus/X00I`) | [swiftxzs/android_device_asus_X00I](https://github.com/swiftxzs/android_device_asus_X00I) | `mithorium-4.19` |
 
 ### Key Tags
 - `phase2-x00i-build-ok` (in `kernel_msm-4.19` and `kernel_devicetree_xiaomi-msm8937`) — Phase 2 build-verified baseline.
