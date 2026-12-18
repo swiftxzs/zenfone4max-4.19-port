@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="swiftxzs" fetch="https://github.com/swiftxzs" />
+  <remote name="mi-thorium" fetch="https://github.com/Mi-Thorium" />
+
+  <!-- X00I Device & Vendor trees -->
+  <project path="device/asus/X00I" name="android_device_asus_X00I" remote="swiftxzs" revision="mithorium-4.19" />
+  <project path="vendor/asus/X00I" name="proprietary_vendor_asus_X00I" remote="swiftxzs" revision="mithorium-4.19" />
+
+  <!-- Mi-Thorium common device, hardware & vendor trees -->
+  <project path="device/xiaomi/mithorium-common" name="android_device_xiaomi_mithorium-common" remote="mi-thorium" revision="lineage-21/4.19" />
+  <project path="vendor/xiaomi/mithorium-common" name="proprietary_vendor_xiaomi_mithorium-common" remote="mi-thorium" revision="lineage-21/4.19" />
+  <project path="hardware/mithorium-common" name="android_hardware_mithorium_common" remote="mi-thorium" revision="lineage-21" />
+
+  <!-- X00I Linux 4.19 kernel -->
+  <project path="kernel/xiaomi/msm8937" name="kernel_msm-4.19" remote="swiftxzs" revision="mithorium/a13/master" />
+</manifest>
